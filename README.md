@@ -19,6 +19,9 @@ hardware meets software: sensors, microcontrollers, firmware, and the testing th
 | **suture-force-sensing** *(private, available on request)* | Force-sensing practice station for surgical trainees: two-channel load-cell acquisition, calibration and session logging *(in development)* | ESP32, NAU7802, C++, Python |
 | [Team repo: poker-bot-hackathon](https://github.com/Wriskyzeus/poker-bot-hackathon) | Our team's tournament bot (strategy by my teammate) | Python |
 
+<sub>Most of these projects were built during 2026 and published here together in December 2026. Each README has a
+"Project history" section with the real timeline.</sub>
+
 ### Tools I use
 
 C · C++ · Python · Java · ESP32 · Raspberry Pi · Arduino · Intel Quartus · Multisim · MATLAB · Git
