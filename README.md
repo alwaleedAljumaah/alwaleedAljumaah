@@ -7,6 +7,7 @@ hardware meets software: sensors, microcontrollers, firmware, and the testing th
 - 🛰️ PCB design · **uORover**
 - 🤖 Co-developing **SEEKR**, an autonomous object-finding robot (Raspberry Pi 5 vision + ESP32 control)
 - 🃏 QA & benchmarking lead, **IEEE uOttawa × LARUS Poker Bot Hackathon** · top 5, Best Comeback category
+- 🧥 Thermal model, intake standard and cost model for **OneCoat** · EWB uOttawa Design Competition 2026
 
 ### Projects
 
@@ -14,7 +15,8 @@ hardware meets software: sensors, microcontrollers, firmware, and the testing th
 |---|---|---|
 | [**uo-monte-qa**](https://github.com/alwaleedAljumaah/uo-monte-qa) | Adversarial testing for a heads-up poker AI: paired-seat benchmark harness, 13 original opponents, ~3,700 matches, release-gate audit | Python, statistics, testing |
 | [**sensorhub**](https://github.com/alwaleedAljumaah/sensorhub) | Classroom environment monitor for special-education teachers: ESP32 sensors, LCD alerts, Wi-Fi logging to Google Sheets, mobile app | ESP32, C++, Apps Script |
-| [**suture-force-sensing**](https://github.com/alwaleedAljumaah/suture-force-sensing) | Force-sensing practice station for surgical trainees: two-channel load-cell acquisition, calibration and session logging *(in development)* | ESP32, NAU7802, C++, Python |
+| [**onecoat**](https://github.com/alwaleedAljumaah/onecoat) | Winter coat from donated tents and sleeping bags that converts to a sleeping bag, for Ottawa's unhoused community: heat-balance sizing model, zipper state machine, intake standard, cost model | Python, thermal modelling |
+| **suture-force-sensing** *(private, available on request)* | Force-sensing practice station for surgical trainees: two-channel load-cell acquisition, calibration and session logging *(in development)* | ESP32, NAU7802, C++, Python |
 | [Team repo: poker-bot-hackathon](https://github.com/Wriskyzeus/poker-bot-hackathon) | Our team's tournament bot (strategy by my teammate) | Python |
 
 ### Tools I use
